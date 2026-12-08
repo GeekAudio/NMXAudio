@@ -1,5 +1,10 @@
 # NMXAudio Changelog
 
+## NMXAudio 1.1.2
+
+- Request the controller's working power state after joining the IOKit power tree so NVIDIA HDMI and DisplayPort audio can resume after system sleep.
+- [Release and checksum](https://github.com/GeekAudio/NMXAudio/releases/tag/v1.1.2) · [Installation and rollback](NMXAudio/DEPLOYMENT.md)
+
 ## NMXAudio 1.1.1
 
 - Ships the complete Tahoe `NMXAudio.kext` with AppleHDA 600.2 and its plug-ins in a single ZIP.
